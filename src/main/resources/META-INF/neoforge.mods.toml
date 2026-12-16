@@ -1,0 +1,47 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "${issues}"
+
+[[mods]]
+modId = "punchy_figura_compat"
+version = "${version}"
+displayName = "Punchy Moves x Figura Compat"
+authors = "${authors}"
+displayURL = "${url}"
+description = '''
+Unofficial compatibility between Punchy! Moves and Figura. Figura avatars are drawn after
+Punchy has posed the player, and Punchy's whole-body motion (swimming, leaning, riding)
+reaches the avatar. Not affiliated with either mod's authors.
+'''
+
+[[mixins]]
+config = "punchy_figura_compat.mixins.json"
+
+[[dependencies.punchy_figura_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.217,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.punchy_figura_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.punchy_figura_compat]]
+modId = "figura"
+type = "optional"
+versionRange = "${figura_range}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.punchy_figura_compat]]
+modId = "punchy_moves"
+type = "optional"
+versionRange = "${punchy_range}"
+ordering = "NONE"
+side = "CLIENT"
